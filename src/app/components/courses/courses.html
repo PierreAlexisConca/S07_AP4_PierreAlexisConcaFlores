@@ -1,0 +1,9 @@
+<section id="games">
+    <h2>Juegos Destacados</h2>
+    <div class="course-container">
+        <div class="course-card" *ngFor="let game of games">
+            <h3>{{ game.name }}</h3>
+            <p>{{ game.description }}</p>
+        </div>
+    </div>
+</section>

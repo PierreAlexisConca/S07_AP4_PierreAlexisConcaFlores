@@ -1,0 +1,8 @@
+ <section id="contact">
+    <h2>Contacto</h2>
+    <input type="text" placeholder="Nombre gamer" [(ngModel)]="nombre">
+    <input type="email" placeholder="Correo electrónico" [(ngModel)]="email">
+    <textarea placeholder="¿En qué podemos ayudarte?" [(ngModel)]="mensaje"></textarea>
+    <br><br>
+    <button (click)="enviar()">Enviar</button>
+</section>

@@ -1,1 +1,116 @@
+body {
+	font-family: 'Segoe UI', Arial, sans-serif;
+	background: #181a20;
+	color: #f3f3f3;
+	margin: 0;
+}
+
+header {
+	background: #23272f;
+	padding: 1rem 2rem;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+}
+header h2 {
+	margin: 0;
+	color: #00e0ff;
+}
+nav a {
+	color: #f3f3f3;
+	margin: 0 1rem;
+	text-decoration: none;
+	font-weight: 500;
+	transition: color 0.2s;
+}
+nav a:hover {
+	color: #00e0ff;
+}
+
+.hero {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	padding: 2rem;
+	background: linear-gradient(90deg, #23272f 60%, #00e0ff22 100%);
+}
+.hero-content {
+	max-width: 50%;
+}
+.hero-image img {
+	width: 320px;
+	border-radius: 1rem;
+	box-shadow: 0 4px 24px #00e0ff44;
+}
+.course-container {
+	display: flex;
+	gap: 1.5rem;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin: 2rem 0;
+}
+.course-card {
+	background: #23272f;
+	border-radius: 1rem;
+	box-shadow: 0 2px 8px #0006;
+	padding: 1.5rem;
+	min-width: 220px;
+	max-width: 260px;
+	text-align: center;
+	transition: transform 0.2s;
+}
+.course-card:hover {
+	transform: translateY(-8px) scale(1.04);
+	box-shadow: 0 6px 24px #00e0ff55;
+}
+.benefits-list {
+	display: flex;
+	gap: 1rem;
+	flex-wrap: wrap;
+	justify-content: center;
+	margin: 1.5rem 0;
+}
+.benefits-item {
+	background: #23272f;
+	color: #00e0ff;
+	padding: 1rem 2rem;
+	border-radius: 2rem;
+	font-weight: 500;
+	box-shadow: 0 2px 8px #00e0ff22;
+}
+section {
+	margin: 2rem auto;
+	max-width: 900px;
+	padding: 1rem;
+}
+#contact input, #contact textarea {
+	width: 100%;
+	margin-bottom: 1rem;
+	padding: 0.75rem;
+	border-radius: 0.5rem;
+	border: none;
+	background: #23272f;
+	color: #f3f3f3;
+}
+#contact button {
+	background: #00e0ff;
+	color: #181a20;
+	border: none;
+	padding: 0.75rem 2rem;
+	border-radius: 2rem;
+	font-weight: bold;
+	cursor: pointer;
+	transition: background 0.2s;
+}
+#contact button:hover {
+	background: #00b8cc;
+}
+footer {
+	background: #23272f;
+	color: #aaa;
+	text-align: center;
+	padding: 1.5rem 0 1rem 0;
+	margin-top: 2rem;
+	border-top: 2px solid #00e0ff22;
+}
 /* You can add global styles to this file, and also import other style files */
